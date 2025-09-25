@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, Arial, sans-serif}
+:root{--accent:#2563eb;--muted:#6b7280}
+.app-shell{display:flex;min-height:100vh}
+.sidebar{width:260px;border-right:1px solid #e5e7eb;padding:1rem;background:#fafafa}
+.content{flex:1;padding:1.5rem}
+.header{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0}
+.card{background:#fff;border:1px solid #e5e7eb;padding:1rem;border-radius:8px;box-shadow:0 1px 2px rgba(16,24,40,0.03)}
+.btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+.input{padding:8px;border:1px solid #d1d5db;border-radius:6px;width:100%}
+.link{display:block;padding:8px 10px;border-radius:6px;color:var(--muted);text-decoration:none}
+.link:hover{background:#f3f4f6;color:#111}
+.small{font-size:0.9rem;color:var(--muted)}
+.map-mock{height:260px;border-radius:6px;border:1px dashed #cbd5e1;background:linear-gradient(90deg,#f8fafc,#fff)}
+.tracker-dot{width:14px;height:14px;border-radius:50%;background:crimson;position:relative;left:0;top:0}
+.nav-title{font-weight:600;margin-bottom:0.5rem}
